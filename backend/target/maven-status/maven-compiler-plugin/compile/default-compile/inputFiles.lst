@@ -38,6 +38,7 @@
 /home/manas/College/elearning-platform/backend/src/main/java/com/elearning/security/UserDetailsServiceImpl.java
 /home/manas/College/elearning-platform/backend/src/main/java/com/elearning/model/User.java
 /home/manas/College/elearning-platform/backend/src/main/java/com/elearning/model/CourseType.java
+/home/manas/College/elearning-platform/backend/src/main/java/com/elearning/controller/FileController.java
 /home/manas/College/elearning-platform/backend/src/main/java/com/elearning/security/JwtUtils.java
 /home/manas/College/elearning-platform/backend/src/main/java/com/elearning/dto/CourseRequest.java
 /home/manas/College/elearning-platform/backend/src/main/java/com/elearning/dto/NoteResponse.java
@@ -55,5 +56,6 @@
 /home/manas/College/elearning-platform/backend/src/main/java/com/elearning/controller/InstructorController.java
 /home/manas/College/elearning-platform/backend/src/main/java/com/elearning/service/InstructorService.java
 /home/manas/College/elearning-platform/backend/src/main/java/com/elearning/dto/MentoringSessionResponse.java
+/home/manas/College/elearning-platform/backend/src/main/java/com/elearning/service/FileStorageService.java
 /home/manas/College/elearning-platform/backend/src/main/java/com/elearning/dto/SignupRequest.java
 /home/manas/College/elearning-platform/backend/src/main/java/com/elearning/dto/CourseDTO.java

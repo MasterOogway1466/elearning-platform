@@ -37,6 +37,7 @@ com/elearning/security/services/UserDetailsImpl.class
 com/elearning/dto/LoginRequest.class
 com/elearning/security/WebSecurityConfig.class
 com/elearning/ELearningApplication$1.class
+com/elearning/controller/FileController.class
 com/elearning/config/CorsConfig.class
 com/elearning/model/ChapterDetail.class
 com/elearning/controller/TestController.class
@@ -47,6 +48,7 @@ com/elearning/dto/EnrollmentRequest.class
 com/elearning/dto/MentoringSessionRequest.class
 com/elearning/model/Certificate.class
 com/elearning/model/CourseStatus.class
+com/elearning/service/FileStorageService.class
 com/elearning/service/UserService.class
 com/elearning/controller/AuthController.class
 com/elearning/model/Enrollment.class
